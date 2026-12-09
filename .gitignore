@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+backend/.venv/
+.env
+backend/.env
+.DS_Store
+backend/uploads/
