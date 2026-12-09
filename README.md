@@ -52,5 +52,5 @@ The application will be available at: [http://localhost:5001](http://localhost:5
 ## 📂 Project Structure
 - `/backend`: Express.js server, Mongoose models, and API routes.
 - `/frontend`: Vanilla JS, CSS, and HTML for the user interface.
-Build by Arun Jangra
+Build by Arun Jangra  
 
